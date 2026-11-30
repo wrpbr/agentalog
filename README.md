@@ -34,7 +34,7 @@ Ask: "Find MCP servers for PostgreSQL and show their source repositories."
 - `get_listing_readme` reads the available documentation.
 - `listing_security` reads available review signals and their limits.
 - `listing_history` reads recorded changes.
-- `listing_dependencies` reads declared packages, repositories and cached public evidence for free.
+- `listing_dependencies` reads declared packages, repositories and cached public evidence.
 - `watch_dependency_changes` enables continuing checks with an existing paid watch pass.
 - `dependency_changes` reads before/after evidence and dates from your watch.
 
@@ -43,18 +43,18 @@ not a guarantee that a tool is safe. Agentalog is independent of the Official MC
 
 ## Access and cost
 
-Start with the free catalog and cached dependency evidence. A single watch slot, Team or Business pass includes
-continuing package, publisher, repository and domain checks. Reuse your active pass. The service records changes
-and verifiable expiry reminders at 30, 15 and 7 days. Missing evidence stays unknown.
-If you need a pass, complete the purchase on the website. The connection above disables payment transactions
-through the assistant. Read the current price and conditions when opening the paid feature.
-We have not measured equivalent-task token or money savings.
+Without an account, only the first page of `GET https://agentalog.com/api/listings` opens, over HTTP. A free account (OAuth sign-in in the MCP client, or an API key) gets 5 catalog lookups per day; beyond that, each read costs US$ 0.05 through x402 or prepaid credit, or uses the MAT reads package. Start with those lookups and the cached dependency evidence. Any single watch slot, Team or Business pass already covers ongoing package, publisher, repository and domain checks, recording changes alongside 30, 15 and 7-day verifiable expiry reminders (missing evidence stays unknown).
+When you need a pass, complete the purchase on the website after reviewing the current price and terms, since the URL above disables in-assistant payment transactions. We have not measured equivalent-task token or money savings.
 
 ## Documentation and support
 
 - [Setup and API documentation](https://agentalog.com/developers)
 - [Live API contract](https://agentalog.com/openapi.json)
 - [Agent reference](https://agentalog.com/llms.txt)
+- [MCP protection gateway guide](https://agentalog.com/guides/mcp-protection-gateway)
+- [Verified skill copies guide](https://agentalog.com/guides/verified-skill-copies)
+- [Daily verification seals and MCP contract quality guide](https://agentalog.com/guides/mcp-verification-seals)
+- [Local agent monitor and Claude Code allowlist guide](https://agentalog.com/guides/agent-monitor-and-allowlist)
 - [Package publisher and domain watch guide](https://agentalog.com/guides/package-publisher-watch)
 
 Send support requests to contato@agentalog.com or open an issue here. The files in this repository use the MIT-0

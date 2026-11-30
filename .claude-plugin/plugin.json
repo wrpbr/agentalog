@@ -1,7 +1,7 @@
 {
   "name": "agentalog",
   "displayName": "Agent Auto Log",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "Find tools and inspect their sources. Watch package publishers, repositories and domains with dated changes through the remote MCP server.",
   "author": {
     "name": "Agentalog",
